@@ -1,13 +1,22 @@
 {
   "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.14.0/.schema/devbox.schema.json",
   "packages": [
+    "fish@latest",
+    "aws-vault@latest",
+    "git-recent@latest",
+    "mise@latest",
+    "fzf@latest",
+    "awscli2@latest",
+    "jaq@latest",
+    "uv@latest",
     "ffmpeg@latest",
     "granted@latest",
     "difftastic@latest",
     "gh@latest",
     "qrcode@latest",
     "ripgrep@latest",
-    "git-lfs@latest"
+    "git-lfs@latest",
+    "buildkite-cli@latest"
   ],
   "shell": {
     "init_hook": [
