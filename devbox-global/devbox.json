@@ -1,7 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.14.0/.schema/devbox.schema.json",
   "packages": [
-    "fish@latest",
     "aws-vault@latest",
     "git-recent@latest",
     "mise@latest",
