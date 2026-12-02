@@ -10,28 +10,22 @@ importers:
     dependencies:
       '@amplitude/ampli':
         specifier: ^1.36.6
-        version: 1.36.6
+        version: 1.36.6(supports-color@10.2.2)
       '@anthropic-ai/claude-code':
         specifier: ^2.1.302
         version: 2.1.302
       '@anthropic-ai/sandbox-runtime':
         specifier: ^0.0.80
         version: 0.0.80
-      '@beads/bd':
-        specifier: 1.3.1
-        version: 1.3.1
+      '@datadog/pup':
+        specifier: ^2.7.4
+        version: 2.7.4
       '@doist/todoist-cli':
         specifier: ^5.5.2
-        version: 5.5.2(type-fest@4.41.0)
+        version: 5.5.2(supports-color@10.2.2)(type-fest@4.41.0)
       '@earendil-works/pi-coding-agent':
         specifier: ^1.3.0
-        version: 1.3.0(@aws-sdk/credential-provider-node@3.972.86)(@smithy/signature-v4@5.7.4)(ws@8.22.0)(zod@4.6.6)
-      '@github/copilot':
-        specifier: ^1.0.98
-        version: 1.0.98
-      '@strongdm/leash':
-        specifier: ^1.1.7
-        version: 1.1.7
+        version: 1.3.0(@aws-sdk/credential-provider-node@3.972.86)(@smithy/signature-v4@5.7.4)(supports-color@10.2.2)(ws@8.22.0)(zod@4.6.6)
       claude-code-costs:
         specifier: ^1.0.1
         version: 1.0.1
@@ -246,19 +240,42 @@ packages:
     resolution: {integrity: sha512-4zBIxpPzowiZpusoFkyGVwakdRJUyuH5PxQ/PrqghfdFWWasvnCdPfQXHrenDai+gyLARulZjZowCOj6fjT4pA==}
     engines: {node: '>=6.9.0'}
 
-  '@beads/bd@1.3.1':
-    resolution: {integrity: sha512-1CDk1ddWz0F76tuDvFXxklG0Ez2nt3zBMRTyDIZ40wIzulQrRPRUAiSISgHRJ/ymlMZBEnV5ZM7Q02xKZEvbFg==}
-    engines: {node: '>=14.0.0'}
-    cpu: [x64, arm64]
-    os: [darwin, linux, win32, android]
-    hasBin: true
-
   '@borewit/text-codec@0.2.2':
     resolution: {integrity: sha512-DDaRehssg1aNrH4+2hnj1B7vnUGEjU6OIlyRdkMd0aUdIUvKXrJfXsy8LVtXAy7DRvYVluWbMspsRhz2lcW0mQ==}
 
   '@colors/colors@1.5.0':
     resolution: {integrity: sha512-ooWCrlZP11i8GImSjTHYHLkvFDP48nS4+204nGb1RiX/WXYHmJA2III9/e2DWVabCESdW7hBAEzHRqUn9OUVvQ==}
     engines: {node: '>=0.1.90'}
+
+  '@datadog/pup-darwin-arm64@2.7.4':
+    resolution: {integrity: sha512-t/NHCPg7DIjxER67w/lveuflgT9DiJGmg+OV/fv43uI1SBDfHsVL3s7jRDy9QH7RWAizfdWkA1kb02s2n+KcyA==}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@datadog/pup-darwin-x64@2.7.4':
+    resolution: {integrity: sha512-pioLJx1CRBriaRwcu+VNpKAFhJ0EnRLhG5xiPUTfucHrbQ0GkgxdLvVI5dOCMjUZL/C/Lh9ZE8JS72WPZZ4FMQ==}
+    cpu: [x64]
+    os: [darwin]
+
+  '@datadog/pup-linux-arm64@2.7.4':
+    resolution: {integrity: sha512-KyRdnLmuVHyqpjVAVwWHdKmJskMcLxlNoDxMgFaY2kujG+FBFzkV+aT5aWqM4ylhbRW3gjvzbcVJYRTvB5F14Q==}
+    cpu: [arm64]
+    os: [linux]
+
+  '@datadog/pup-linux-x64@2.7.4':
+    resolution: {integrity: sha512-yBEDOAq5MPxN15Pict03HYnzfeB7PMrU1k4qjAsSW6sRDFmZ/pZS5ZJTU7zv3KlyxKfo9q1vdBex5LPVyCKurg==}
+    cpu: [x64]
+    os: [linux]
+
+  '@datadog/pup-win32-x64@2.7.4':
+    resolution: {integrity: sha512-NAicItkBeNu3KYtor5BLxdstgSE2ZdEQImU34riL7eD8ghitp6hb64DiaWcMIw59GpT0IkbxedtSdY5itwPFCQ==}
+    cpu: [x64]
+    os: [win32]
+
+  '@datadog/pup@2.7.4':
+    resolution: {integrity: sha512-u8Vof8LJ+MruxLAH/CLrtRgyFesJ9x24DRv+YmH/fxGimdkg9t/PyJMKH8hGQNjw/IB5KbQEZX63NfcdLryrSg==}
+    engines: {node: '>=18'}
+    hasBin: true
 
   '@doist/cli-core@1.7.0':
     resolution: {integrity: sha512-EHgLfQpqWwuM8lhLDcqv7XUf8uPtJI4lkMMpQIcYDexQjJalbbxDBvu5d5bDHTlbhHu8M7+B5H9VovBGnvYNoA==}
@@ -330,62 +347,6 @@ packages:
   '@earendil-works/pi-tui@1.3.0':
     resolution: {integrity: sha512-AlKvEwEWyVtnuw7SVb4N/mUhlfIohyFslUNWarZVdLHHSdt3ca5EhMLwTzblBpDpaofSz+f+tAHie6CfxVrWKA==}
     engines: {node: '>=22.19.0'}
-
-  '@github/copilot-darwin-arm64@1.0.98':
-    resolution: {integrity: sha512-2V3TL1nKk43TvxIa8T28df9+6VYT2zR/aSQLyd8WOVhUsF2hhpNzDeXGMOYEuyn2UrkbIJJ1V2TRrhQm+6HW1g==}
-    cpu: [arm64]
-    os: [darwin]
-    hasBin: true
-
-  '@github/copilot-darwin-x64@1.0.98':
-    resolution: {integrity: sha512-pQYqPtMcX75MO87Wd4Grqn0W5EzEJ88EPOulTszRa/3eYH41Dr5UEPaYW96ng53pnKvn1VwnJSm+X18YQfAYYw==}
-    cpu: [x64]
-    os: [darwin]
-    hasBin: true
-
-  '@github/copilot-linux-arm64@1.0.98':
-    resolution: {integrity: sha512-x8VTkvNbXPxoKS8SVBQmC5fZw9Ccgcq/c8yy+D0KybUeBAfcRq0f4uRYxgbxNKHeEajtnCldTDa1bHrtY+rDfQ==}
-    cpu: [arm64]
-    os: [linux]
-    libc: [glibc]
-    hasBin: true
-
-  '@github/copilot-linux-x64@1.0.98':
-    resolution: {integrity: sha512-CspYuA5OeroO+4kRukm7KG3b8CI1HUkhviilmcwyZkWKwSBIBjDRypBLqHy62aUWUnsq3SVnIUsMrq6rthD4EA==}
-    cpu: [x64]
-    os: [linux]
-    libc: [glibc]
-    hasBin: true
-
-  '@github/copilot-linuxmusl-arm64@1.0.98':
-    resolution: {integrity: sha512-LNEoFdmLjkTH2hYlHaAZFC1DkFy54Y49YLvBHwFKRNf7uevVUsOQZGJkUnHJ4htg+MZsPfBtPCmPGraqcn2VEw==}
-    cpu: [arm64]
-    os: [linux]
-    libc: [musl]
-    hasBin: true
-
-  '@github/copilot-linuxmusl-x64@1.0.98':
-    resolution: {integrity: sha512-wJySr1p2risGZ+vjEYiYY6ELRgA7CL+VFC6XtDpSoHk0lG4fQdRlsVAXGADWYZ5gcaR5sSXavLzIA1BUfocGnw==}
-    cpu: [x64]
-    os: [linux]
-    libc: [musl]
-    hasBin: true
-
-  '@github/copilot-win32-arm64@1.0.98':
-    resolution: {integrity: sha512-yPkAty299gYhSmNicQ1tTA0AuUMHTgxxIfWSDkLGZ06VK1gtV89sRVpsXN+jN9WLOFb42djDbqWm9oMskxMmNQ==}
-    cpu: [arm64]
-    os: [win32]
-    hasBin: true
-
-  '@github/copilot-win32-x64@1.0.98':
-    resolution: {integrity: sha512-XlSIx7egXW4q3tbsPPl37WC0IxxRpjdwDIBLgTtzPR3qynBZML/H11WNandTVw5fVAUxnQ/RZE32r3At9emXQA==}
-    cpu: [x64]
-    os: [win32]
-    hasBin: true
-
-  '@github/copilot@1.0.98':
-    resolution: {integrity: sha512-zpXwyI8hLUM/0r9DqSRqxemRBIewLrUzTH+5sQXVH7/VKUaC4SbtbG0YHj1gpjH4YDZOvHZAl9taFQa9Kwl+Pg==}
-    hasBin: true
 
   '@google/genai@2.21.0':
     resolution: {integrity: sha512-+PDtco2/Z0ONdzCGekCoCT+O1VJS9xJQNN4XzQpXG/t3El/SWWMkCWlFRO1KmivOHPa4Q0VjUYu1HBKCZ/v33Q==}
@@ -876,13 +837,6 @@ packages:
   '@stablelib/base64@1.0.1':
     resolution: {integrity: sha512-1bnPQqSxSuc3Ii6MhBysoWCg58j97aUjuCSZrGSmDxNqtytIi0k8utUenAwTZN4V5mXXYGsVUI9zeBqy+jBOSQ==}
 
-  '@strongdm/leash@1.1.7':
-    resolution: {integrity: sha512-sVaOyU3g2EdB7O/4Ej31T4tJ2+CJvIyE2QidrBqIKSXTJZhlG73NsY29IG28NMwhkAyMvAcc9SbWWlhijypx9A==}
-    engines: {node: '>=18'}
-    cpu: [x64, arm64]
-    os: [darwin, linux]
-    hasBin: true
-
   '@tokenizer/inflate@0.4.1':
     resolution: {integrity: sha512-2mAv+8pkG6GIZiF1kNg1jAjh27IDxEPKwdGul3snfztFerfPGI1LjDezZp3i7BElXompqEtPmoPx6c2wgtWsOA==}
     engines: {node: '>=18'}
@@ -1285,10 +1239,6 @@ packages:
   delayed-stream@1.0.0:
     resolution: {integrity: sha512-ZySD7Nf91aLB0RxL4KGrKHBXl7Eds1DAmEdcoVawXnLD7SDhpNgtuII2aAkg7a7QS41jxPSZ17p4VdGnMHk3MQ==}
     engines: {node: '>=0.4.0'}
-
-  detect-libc@2.1.2:
-    resolution: {integrity: sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==}
-    engines: {node: '>=8'}
 
   diff@8.0.4:
     resolution: {integrity: sha512-DPi0FmjiSU5EvQV0++GFDOJ9ASQUVFh5kD+OzOnYdi7n3Wpm9hWWGfB/O2blfHcMVTL5WkQXSnRiK9makhrcnw==}
@@ -2778,23 +2728,23 @@ packages:
 
 snapshots:
 
-  '@amplitude/ampli@1.36.6':
+  '@amplitude/ampli@1.36.6(supports-color@10.2.2)':
     dependencies:
       '@amplitude/identify': 1.10.2
       '@amplitude/node': 1.10.2
       '@amplitude/types': 1.10.2
       '@babel/parser': 7.29.7
-      '@babel/traverse': 7.29.7
-      '@oclif/command': 1.8.36(@oclif/config@1.18.17)
-      '@oclif/config': 1.18.17
+      '@babel/traverse': 7.29.7(supports-color@10.2.2)
+      '@oclif/command': 1.8.36(@oclif/config@1.18.17(supports-color@10.2.2))(supports-color@10.2.2)
+      '@oclif/config': 1.18.17(supports-color@10.2.2)
       '@oclif/errors': 1.3.6
       '@oclif/parser': 3.8.17
-      '@oclif/plugin-autocomplete': 0.3.0
-      '@oclif/plugin-help': 3.3.1
-      '@oclif/plugin-update': 1.5.0
-      '@oclif/plugin-warn-if-update-available': 1.7.3
+      '@oclif/plugin-autocomplete': 0.3.0(supports-color@10.2.2)
+      '@oclif/plugin-help': 3.3.1(supports-color@10.2.2)
+      '@oclif/plugin-update': 1.5.0(supports-color@10.2.2)
+      '@oclif/plugin-warn-if-update-available': 1.7.3(supports-color@10.2.2)
       '@phenomnomnominal/tsquery': 3.0.0(typescript@3.9.10)
-      '@sentry/node': 6.19.7
+      '@sentry/node': 6.19.7(supports-color@10.2.2)
       '@sentry/types': 6.19.7
       '@types/debug': 4.1.13
       '@types/inquirer': 8.2.13
@@ -2803,7 +2753,7 @@ snapshots:
       chalk: 2.4.2
       client-oauth2: 4.3.3
       conf: 6.2.4
-      debug: 4.4.3(supports-color@8.1.1)
+      debug: 4.4.3(supports-color@10.2.2)
       dotenv: 8.6.0
       fs-extra: 8.1.0
       get-port: 5.1.1
@@ -2811,7 +2761,7 @@ snapshots:
       graphql: 15.10.2
       graphql-request: 3.7.0(graphql@15.10.2)
       graphql-tag: 2.12.7(graphql@15.10.2)
-      https-proxy-agent: 5.0.1
+      https-proxy-agent: 5.0.1(supports-color@10.2.2)
       ignore-walk: 3.0.4
       inquirer: 8.2.6
       inquirer-autocomplete-prompt: 2.0.1(inquirer@8.2.6)
@@ -3118,7 +3068,7 @@ snapshots:
       '@babel/parser': 7.29.7
       '@babel/types': 7.29.7
 
-  '@babel/traverse@7.29.7':
+  '@babel/traverse@7.29.7(supports-color@10.2.2)':
     dependencies:
       '@babel/code-frame': 7.29.7
       '@babel/generator': 7.29.7
@@ -3126,7 +3076,7 @@ snapshots:
       '@babel/parser': 7.29.7
       '@babel/template': 7.29.7
       '@babel/types': 7.29.7
-      debug: 4.4.3(supports-color@8.1.1)
+      debug: 4.4.3(supports-color@10.2.2)
     transitivePeerDependencies:
       - supports-color
 
@@ -3135,14 +3085,35 @@ snapshots:
       '@babel/helper-string-parser': 7.29.7
       '@babel/helper-validator-identifier': 7.29.7
 
-  '@beads/bd@1.3.1': {}
-
   '@borewit/text-codec@0.2.2': {}
 
   '@colors/colors@1.5.0':
     optional: true
 
-  '@doist/cli-core@1.7.0(commander@15.0.0)(marked-terminal-renderer@2.2.0)(marked@18.1.0)(oauth4webapi@3.8.8)(open@11.0.4)(zod@4.6.6)':
+  '@datadog/pup-darwin-arm64@2.7.4':
+    optional: true
+
+  '@datadog/pup-darwin-x64@2.7.4':
+    optional: true
+
+  '@datadog/pup-linux-arm64@2.7.4':
+    optional: true
+
+  '@datadog/pup-linux-x64@2.7.4':
+    optional: true
+
+  '@datadog/pup-win32-x64@2.7.4':
+    optional: true
+
+  '@datadog/pup@2.7.4':
+    optionalDependencies:
+      '@datadog/pup-darwin-arm64': 2.7.4
+      '@datadog/pup-darwin-x64': 2.7.4
+      '@datadog/pup-linux-arm64': 2.7.4
+      '@datadog/pup-linux-x64': 2.7.4
+      '@datadog/pup-win32-x64': 2.7.4
+
+  '@doist/cli-core@1.7.0(commander@15.0.0)(marked-terminal-renderer@2.2.0(supports-color@10.2.2))(marked@18.1.0)(oauth4webapi@3.8.8)(open@11.0.4)(zod@4.6.6)':
     dependencies:
       chalk: 5.6.2
       yocto-spinner: 1.2.2
@@ -3150,24 +3121,24 @@ snapshots:
       '@napi-rs/keyring': 1.3.0
       commander: 15.0.0
       marked: 18.1.0
-      marked-terminal-renderer: 2.2.0
+      marked-terminal-renderer: 2.2.0(supports-color@10.2.2)
       oauth4webapi: 3.8.8
       open: 11.0.4
       zod: 4.6.6
 
   '@doist/sdk-kmp@0.2.3': {}
 
-  '@doist/todoist-cli@5.5.2(type-fest@4.41.0)':
+  '@doist/todoist-cli@5.5.2(supports-color@10.2.2)(type-fest@4.41.0)':
     dependencies:
-      '@doist/cli-core': 1.7.0(commander@15.0.0)(marked-terminal-renderer@2.2.0)(marked@18.1.0)(oauth4webapi@3.8.8)(open@11.0.4)(zod@4.6.6)
+      '@doist/cli-core': 1.7.0(commander@15.0.0)(marked-terminal-renderer@2.2.0(supports-color@10.2.2))(marked@18.1.0)(oauth4webapi@3.8.8)(open@11.0.4)(zod@4.6.6)
       '@doist/todoist-sdk': 15.3.2(type-fest@4.41.0)
       '@napi-rs/keyring': 2.1.1
-      '@pnpm/tabtab': 0.5.4
+      '@pnpm/tabtab': 0.5.4(supports-color@10.2.2)
       chalk: 6.0.1
       commander: 15.0.0
       date-fns: 4.4.0
       marked: 18.1.0
-      marked-terminal-renderer: 2.2.0
+      marked-terminal-renderer: 2.2.0(supports-color@10.2.2)
       oauth4webapi: 3.8.8
       open: 11.0.4
       zod: 4.6.6
@@ -3187,9 +3158,9 @@ snapshots:
       uuid: 11.1.1
       zod: 4.3.6
 
-  '@earendil-works/pi-agent-core@1.3.0(@aws-sdk/credential-provider-node@3.972.86)(@smithy/signature-v4@5.7.4)(undici@8.10.2)(ws@8.22.0)(zod@4.6.6)':
+  '@earendil-works/pi-agent-core@1.3.0(@aws-sdk/credential-provider-node@3.972.86)(@smithy/signature-v4@5.7.4)(supports-color@10.2.2)(undici@8.10.2)(ws@8.22.0)(zod@4.6.6)':
     dependencies:
-      '@earendil-works/pi-ai': 1.3.0(@aws-sdk/credential-provider-node@3.972.86)(@smithy/signature-v4@5.7.4)(undici@8.10.2)(ws@8.22.0)(zod@4.6.6)
+      '@earendil-works/pi-ai': 1.3.0(@aws-sdk/credential-provider-node@3.972.86)(@smithy/signature-v4@5.7.4)(supports-color@10.2.2)(undici@8.10.2)(ws@8.22.0)(zod@4.6.6)
       typebox: 1.3.27
     transitivePeerDependencies:
       - '@aws-sdk/credential-provider-node'
@@ -3204,15 +3175,15 @@ snapshots:
       - ws
       - zod
 
-  '@earendil-works/pi-ai@1.3.0(@aws-sdk/credential-provider-node@3.972.86)(@smithy/signature-v4@5.7.4)(undici@8.10.2)(ws@8.22.0)(zod@4.6.6)':
+  '@earendil-works/pi-ai@1.3.0(@aws-sdk/credential-provider-node@3.972.86)(@smithy/signature-v4@5.7.4)(supports-color@10.2.2)(undici@8.10.2)(ws@8.22.0)(zod@4.6.6)':
     dependencies:
       '@anthropic-ai/sdk': 0.129.0(zod@4.6.6)
       '@aws-sdk/client-bedrock-runtime': 3.1127.0
       '@earendil-works/pi-telemetry': 1.3.0
-      '@google/genai': 2.21.0
+      '@google/genai': 2.21.0(supports-color@10.2.2)
       '@smithy/node-http-handler': 4.12.1
-      http-proxy-agent: 9.1.0
-      https-proxy-agent: 9.1.0
+      http-proxy-agent: 9.1.0(supports-color@10.2.2)
+      https-proxy-agent: 9.1.0(supports-color@10.2.2)
       openai: 7.19.0(@aws-sdk/credential-provider-node@3.972.86)(@smithy/signature-v4@5.7.4)(undici@8.10.2)(ws@8.22.0)(zod@4.6.6)
       partial-json: 0.1.7
       typebox: 1.3.27
@@ -3233,10 +3204,10 @@ snapshots:
     dependencies:
       quickjs-wasi: 3.6.2
 
-  '@earendil-works/pi-coding-agent@1.3.0(@aws-sdk/credential-provider-node@3.972.86)(@smithy/signature-v4@5.7.4)(ws@8.22.0)(zod@4.6.6)':
+  '@earendil-works/pi-coding-agent@1.3.0(@aws-sdk/credential-provider-node@3.972.86)(@smithy/signature-v4@5.7.4)(supports-color@10.2.2)(ws@8.22.0)(zod@4.6.6)':
     dependencies:
-      '@earendil-works/pi-agent-core': 1.3.0(@aws-sdk/credential-provider-node@3.972.86)(@smithy/signature-v4@5.7.4)(undici@8.10.2)(ws@8.22.0)(zod@4.6.6)
-      '@earendil-works/pi-ai': 1.3.0(@aws-sdk/credential-provider-node@3.972.86)(@smithy/signature-v4@5.7.4)(undici@8.10.2)(ws@8.22.0)(zod@4.6.6)
+      '@earendil-works/pi-agent-core': 1.3.0(@aws-sdk/credential-provider-node@3.972.86)(@smithy/signature-v4@5.7.4)(supports-color@10.2.2)(undici@8.10.2)(ws@8.22.0)(zod@4.6.6)
+      '@earendil-works/pi-ai': 1.3.0(@aws-sdk/credential-provider-node@3.972.86)(@smithy/signature-v4@5.7.4)(supports-color@10.2.2)(undici@8.10.2)(ws@8.22.0)(zod@4.6.6)
       '@earendil-works/pi-codemode': 1.3.0
       '@earendil-works/pi-mcp': 1.3.0
       '@earendil-works/pi-tui': 1.3.0
@@ -3280,46 +3251,9 @@ snapshots:
       get-east-asian-width: 1.6.0
       marked: 18.0.11
 
-  '@github/copilot-darwin-arm64@1.0.98':
-    optional: true
-
-  '@github/copilot-darwin-x64@1.0.98':
-    optional: true
-
-  '@github/copilot-linux-arm64@1.0.98':
-    optional: true
-
-  '@github/copilot-linux-x64@1.0.98':
-    optional: true
-
-  '@github/copilot-linuxmusl-arm64@1.0.98':
-    optional: true
-
-  '@github/copilot-linuxmusl-x64@1.0.98':
-    optional: true
-
-  '@github/copilot-win32-arm64@1.0.98':
-    optional: true
-
-  '@github/copilot-win32-x64@1.0.98':
-    optional: true
-
-  '@github/copilot@1.0.98':
+  '@google/genai@2.21.0(supports-color@10.2.2)':
     dependencies:
-      detect-libc: 2.1.2
-    optionalDependencies:
-      '@github/copilot-darwin-arm64': 1.0.98
-      '@github/copilot-darwin-x64': 1.0.98
-      '@github/copilot-linux-arm64': 1.0.98
-      '@github/copilot-linux-x64': 1.0.98
-      '@github/copilot-linuxmusl-arm64': 1.0.98
-      '@github/copilot-linuxmusl-x64': 1.0.98
-      '@github/copilot-win32-arm64': 1.0.98
-      '@github/copilot-win32-x64': 1.0.98
-
-  '@google/genai@2.21.0':
-    dependencies:
-      google-auth-library: 10.9.1
+      google-auth-library: 10.9.1(supports-color@10.2.2)
       p-retry: 4.6.2
       protobufjs: 7.6.6
       ws: 8.22.0
@@ -3328,21 +3262,21 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@jimp/core@1.6.1':
+  '@jimp/core@1.6.1(supports-color@10.2.2)':
     dependencies:
       '@jimp/file-ops': 1.6.1
       '@jimp/types': 1.6.1
       '@jimp/utils': 1.6.1
       await-to-js: 3.0.0
       exif-parser: 0.1.12
-      file-type: 21.3.4
+      file-type: 21.3.4(supports-color@10.2.2)
       mime: 3.0.0
     transitivePeerDependencies:
       - supports-color
 
-  '@jimp/diff@1.6.1':
+  '@jimp/diff@1.6.1(supports-color@10.2.2)':
     dependencies:
-      '@jimp/plugin-resize': 1.6.1
+      '@jimp/plugin-resize': 1.6.1(supports-color@10.2.2)
       '@jimp/types': 1.6.1
       '@jimp/utils': 1.6.1
       pixelmatch: 5.3.0
@@ -3351,43 +3285,43 @@ snapshots:
 
   '@jimp/file-ops@1.6.1': {}
 
-  '@jimp/js-bmp@1.6.1':
+  '@jimp/js-bmp@1.6.1(supports-color@10.2.2)':
     dependencies:
-      '@jimp/core': 1.6.1
+      '@jimp/core': 1.6.1(supports-color@10.2.2)
       '@jimp/types': 1.6.1
       '@jimp/utils': 1.6.1
       bmp-ts: 1.0.9
     transitivePeerDependencies:
       - supports-color
 
-  '@jimp/js-gif@1.6.1':
+  '@jimp/js-gif@1.6.1(supports-color@10.2.2)':
     dependencies:
-      '@jimp/core': 1.6.1
+      '@jimp/core': 1.6.1(supports-color@10.2.2)
       '@jimp/types': 1.6.1
       gifwrap: 0.10.1
       omggif: 1.0.10
     transitivePeerDependencies:
       - supports-color
 
-  '@jimp/js-jpeg@1.6.1':
+  '@jimp/js-jpeg@1.6.1(supports-color@10.2.2)':
     dependencies:
-      '@jimp/core': 1.6.1
+      '@jimp/core': 1.6.1(supports-color@10.2.2)
       '@jimp/types': 1.6.1
       jpeg-js: 0.4.4
     transitivePeerDependencies:
       - supports-color
 
-  '@jimp/js-png@1.6.1':
+  '@jimp/js-png@1.6.1(supports-color@10.2.2)':
     dependencies:
-      '@jimp/core': 1.6.1
+      '@jimp/core': 1.6.1(supports-color@10.2.2)
       '@jimp/types': 1.6.1
       pngjs: 7.0.0
     transitivePeerDependencies:
       - supports-color
 
-  '@jimp/js-tiff@1.6.1':
+  '@jimp/js-tiff@1.6.1(supports-color@10.2.2)':
     dependencies:
-      '@jimp/core': 1.6.1
+      '@jimp/core': 1.6.1(supports-color@10.2.2)
       '@jimp/types': 1.6.1
       utif2: 4.1.0
     transitivePeerDependencies:
@@ -3399,9 +3333,9 @@ snapshots:
       '@jimp/utils': 1.6.1
       zod: 3.25.76
 
-  '@jimp/plugin-blur@1.6.1':
+  '@jimp/plugin-blur@1.6.1(supports-color@10.2.2)':
     dependencies:
-      '@jimp/core': 1.6.1
+      '@jimp/core': 1.6.1(supports-color@10.2.2)
       '@jimp/utils': 1.6.1
     transitivePeerDependencies:
       - supports-color
@@ -3411,9 +3345,9 @@ snapshots:
       '@jimp/types': 1.6.1
       zod: 3.25.76
 
-  '@jimp/plugin-color@1.6.1':
+  '@jimp/plugin-color@1.6.1(supports-color@10.2.2)':
     dependencies:
-      '@jimp/core': 1.6.1
+      '@jimp/core': 1.6.1(supports-color@10.2.2)
       '@jimp/types': 1.6.1
       '@jimp/utils': 1.6.1
       tinycolor2: 1.6.0
@@ -3421,30 +3355,30 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@jimp/plugin-contain@1.6.1':
+  '@jimp/plugin-contain@1.6.1(supports-color@10.2.2)':
     dependencies:
-      '@jimp/core': 1.6.1
+      '@jimp/core': 1.6.1(supports-color@10.2.2)
       '@jimp/plugin-blit': 1.6.1
-      '@jimp/plugin-resize': 1.6.1
+      '@jimp/plugin-resize': 1.6.1(supports-color@10.2.2)
       '@jimp/types': 1.6.1
       '@jimp/utils': 1.6.1
       zod: 3.25.76
     transitivePeerDependencies:
       - supports-color
 
-  '@jimp/plugin-cover@1.6.1':
+  '@jimp/plugin-cover@1.6.1(supports-color@10.2.2)':
     dependencies:
-      '@jimp/core': 1.6.1
-      '@jimp/plugin-crop': 1.6.1
-      '@jimp/plugin-resize': 1.6.1
+      '@jimp/core': 1.6.1(supports-color@10.2.2)
+      '@jimp/plugin-crop': 1.6.1(supports-color@10.2.2)
+      '@jimp/plugin-resize': 1.6.1(supports-color@10.2.2)
       '@jimp/types': 1.6.1
       zod: 3.25.76
     transitivePeerDependencies:
       - supports-color
 
-  '@jimp/plugin-crop@1.6.1':
+  '@jimp/plugin-crop@1.6.1(supports-color@10.2.2)':
     dependencies:
-      '@jimp/core': 1.6.1
+      '@jimp/core': 1.6.1(supports-color@10.2.2)
       '@jimp/types': 1.6.1
       '@jimp/utils': 1.6.1
       zod: 3.25.76
@@ -3472,15 +3406,15 @@ snapshots:
       '@jimp/types': 1.6.1
       zod: 3.25.76
 
-  '@jimp/plugin-hash@1.6.1':
+  '@jimp/plugin-hash@1.6.1(supports-color@10.2.2)':
     dependencies:
-      '@jimp/core': 1.6.1
-      '@jimp/js-bmp': 1.6.1
-      '@jimp/js-jpeg': 1.6.1
-      '@jimp/js-png': 1.6.1
-      '@jimp/js-tiff': 1.6.1
-      '@jimp/plugin-color': 1.6.1
-      '@jimp/plugin-resize': 1.6.1
+      '@jimp/core': 1.6.1(supports-color@10.2.2)
+      '@jimp/js-bmp': 1.6.1(supports-color@10.2.2)
+      '@jimp/js-jpeg': 1.6.1(supports-color@10.2.2)
+      '@jimp/js-png': 1.6.1(supports-color@10.2.2)
+      '@jimp/js-tiff': 1.6.1(supports-color@10.2.2)
+      '@jimp/plugin-color': 1.6.1(supports-color@10.2.2)
+      '@jimp/plugin-resize': 1.6.1(supports-color@10.2.2)
       '@jimp/types': 1.6.1
       '@jimp/utils': 1.6.1
       any-base: 1.1.0
@@ -3492,11 +3426,11 @@ snapshots:
       '@jimp/types': 1.6.1
       zod: 3.25.76
 
-  '@jimp/plugin-print@1.6.1':
+  '@jimp/plugin-print@1.6.1(supports-color@10.2.2)':
     dependencies:
-      '@jimp/core': 1.6.1
-      '@jimp/js-jpeg': 1.6.1
-      '@jimp/js-png': 1.6.1
+      '@jimp/core': 1.6.1(supports-color@10.2.2)
+      '@jimp/js-jpeg': 1.6.1(supports-color@10.2.2)
+      '@jimp/js-png': 1.6.1(supports-color@10.2.2)
       '@jimp/plugin-blit': 1.6.1
       '@jimp/types': 1.6.1
       parse-bmfont-ascii: 1.0.6
@@ -3512,30 +3446,30 @@ snapshots:
       image-q: 4.0.0
       zod: 3.25.76
 
-  '@jimp/plugin-resize@1.6.1':
+  '@jimp/plugin-resize@1.6.1(supports-color@10.2.2)':
     dependencies:
-      '@jimp/core': 1.6.1
+      '@jimp/core': 1.6.1(supports-color@10.2.2)
       '@jimp/types': 1.6.1
       zod: 3.25.76
     transitivePeerDependencies:
       - supports-color
 
-  '@jimp/plugin-rotate@1.6.1':
+  '@jimp/plugin-rotate@1.6.1(supports-color@10.2.2)':
     dependencies:
-      '@jimp/core': 1.6.1
-      '@jimp/plugin-crop': 1.6.1
-      '@jimp/plugin-resize': 1.6.1
+      '@jimp/core': 1.6.1(supports-color@10.2.2)
+      '@jimp/plugin-crop': 1.6.1(supports-color@10.2.2)
+      '@jimp/plugin-resize': 1.6.1(supports-color@10.2.2)
       '@jimp/types': 1.6.1
       '@jimp/utils': 1.6.1
       zod: 3.25.76
     transitivePeerDependencies:
       - supports-color
 
-  '@jimp/plugin-threshold@1.6.1':
+  '@jimp/plugin-threshold@1.6.1(supports-color@10.2.2)':
     dependencies:
-      '@jimp/core': 1.6.1
-      '@jimp/plugin-color': 1.6.1
-      '@jimp/plugin-hash': 1.6.1
+      '@jimp/core': 1.6.1(supports-color@10.2.2)
+      '@jimp/plugin-color': 1.6.1(supports-color@10.2.2)
+      '@jimp/plugin-hash': 1.6.1(supports-color@10.2.2)
       '@jimp/types': 1.6.1
       '@jimp/utils': 1.6.1
       zod: 3.25.76
@@ -3690,9 +3624,20 @@ snapshots:
       supports-color: 5.5.0
       tslib: 1.14.1
 
-  '@oclif/command@1.8.36(@oclif/config@1.18.17)':
+  '@oclif/command@1.8.36(@oclif/config@1.18.17(supports-color@10.2.2))(supports-color@10.2.2)':
     dependencies:
-      '@oclif/config': 1.18.17
+      '@oclif/config': 1.18.17(supports-color@10.2.2)
+      '@oclif/errors': 1.3.6
+      '@oclif/help': 1.0.15(supports-color@10.2.2)
+      '@oclif/parser': 3.8.17
+      debug: 4.4.3(supports-color@10.2.2)
+      semver: 7.8.5
+    transitivePeerDependencies:
+      - supports-color
+
+  '@oclif/command@1.8.36(@oclif/config@1.18.17(supports-color@10.2.2))(supports-color@8.1.1)':
+    dependencies:
+      '@oclif/config': 1.18.17(supports-color@10.2.2)
       '@oclif/errors': 1.3.6
       '@oclif/help': 1.0.15(supports-color@8.1.1)
       '@oclif/parser': 3.8.17
@@ -3701,25 +3646,25 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@oclif/command@1.8.36(@oclif/config@1.18.17)(supports-color@8.1.1)':
+  '@oclif/command@1.8.36(@oclif/config@1.18.2(supports-color@10.2.2))(supports-color@10.2.2)':
     dependencies:
-      '@oclif/config': 1.18.17
+      '@oclif/config': 1.18.2(supports-color@10.2.2)
       '@oclif/errors': 1.3.6
-      '@oclif/help': 1.0.15(supports-color@8.1.1)
+      '@oclif/help': 1.0.15(supports-color@10.2.2)
       '@oclif/parser': 3.8.17
-      debug: 4.4.3(supports-color@8.1.1)
+      debug: 4.4.3(supports-color@10.2.2)
       semver: 7.8.5
     transitivePeerDependencies:
       - supports-color
 
-  '@oclif/command@1.8.36(@oclif/config@1.18.2)':
+  '@oclif/config@1.18.16(supports-color@10.2.2)':
     dependencies:
-      '@oclif/config': 1.18.2
       '@oclif/errors': 1.3.6
-      '@oclif/help': 1.0.15(supports-color@8.1.1)
       '@oclif/parser': 3.8.17
-      debug: 4.4.3(supports-color@8.1.1)
-      semver: 7.8.5
+      debug: 4.4.3(supports-color@10.2.2)
+      globby: 11.1.0
+      is-wsl: 2.2.0
+      tslib: 2.8.1
     transitivePeerDependencies:
       - supports-color
 
@@ -3734,22 +3679,22 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@oclif/config@1.18.17':
+  '@oclif/config@1.18.17(supports-color@10.2.2)':
     dependencies:
       '@oclif/errors': 1.3.6
       '@oclif/parser': 3.8.17
-      debug: 4.4.3(supports-color@8.1.1)
+      debug: 4.4.3(supports-color@10.2.2)
       globby: 11.1.0
       is-wsl: 2.2.0
       tslib: 2.8.1
     transitivePeerDependencies:
       - supports-color
 
-  '@oclif/config@1.18.2':
+  '@oclif/config@1.18.2(supports-color@10.2.2)':
     dependencies:
       '@oclif/errors': 1.3.6
       '@oclif/parser': 3.8.17
-      debug: 4.4.3(supports-color@8.1.1)
+      debug: 4.4.3(supports-color@10.2.2)
       globby: 11.1.0
       is-wsl: 2.2.0
       tslib: 2.8.1
@@ -3771,6 +3716,20 @@ snapshots:
       indent-string: 4.0.0
       strip-ansi: 6.0.1
       wrap-ansi: 7.0.0
+
+  '@oclif/help@1.0.15(supports-color@10.2.2)':
+    dependencies:
+      '@oclif/config': 1.18.16(supports-color@10.2.2)
+      '@oclif/errors': 1.3.6
+      chalk: 4.1.2
+      indent-string: 4.0.0
+      lodash: 4.18.1
+      string-width: 4.2.3
+      strip-ansi: 6.0.1
+      widest-line: 3.1.0
+      wrap-ansi: 6.2.0
+    transitivePeerDependencies:
+      - supports-color
 
   '@oclif/help@1.0.15(supports-color@8.1.1)':
     dependencies:
@@ -3795,24 +3754,24 @@ snapshots:
       chalk: 4.1.2
       tslib: 2.8.1
 
-  '@oclif/plugin-autocomplete@0.3.0':
+  '@oclif/plugin-autocomplete@0.3.0(supports-color@10.2.2)':
     dependencies:
-      '@oclif/command': 1.8.36(@oclif/config@1.18.17)
-      '@oclif/config': 1.18.17
+      '@oclif/command': 1.8.36(@oclif/config@1.18.17(supports-color@10.2.2))(supports-color@10.2.2)
+      '@oclif/config': 1.18.17(supports-color@10.2.2)
       chalk: 4.1.2
-      cli-ux: 5.6.7(@oclif/config@1.18.17)
-      debug: 4.4.3(supports-color@8.1.1)
+      cli-ux: 5.6.7(@oclif/config@1.18.17(supports-color@10.2.2))
+      debug: 4.4.3(supports-color@10.2.2)
       fs-extra: 9.1.0
       moment: 2.30.1
     transitivePeerDependencies:
       - supports-color
 
-  '@oclif/plugin-help@3.3.1':
+  '@oclif/plugin-help@3.3.1(supports-color@10.2.2)':
     dependencies:
-      '@oclif/command': 1.8.36(@oclif/config@1.18.2)
-      '@oclif/config': 1.18.2
+      '@oclif/command': 1.8.36(@oclif/config@1.18.2(supports-color@10.2.2))(supports-color@10.2.2)
+      '@oclif/config': 1.18.2(supports-color@10.2.2)
       '@oclif/errors': 1.3.5
-      '@oclif/help': 1.0.15(supports-color@8.1.1)
+      '@oclif/help': 1.0.15(supports-color@10.2.2)
       chalk: 4.1.2
       indent-string: 4.0.0
       lodash: 4.18.1
@@ -3823,19 +3782,19 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@oclif/plugin-update@1.5.0':
+  '@oclif/plugin-update@1.5.0(supports-color@10.2.2)':
     dependencies:
       '@oclif/color': 0.1.2
-      '@oclif/command': 1.8.36(@oclif/config@1.18.17)
-      '@oclif/config': 1.18.17
+      '@oclif/command': 1.8.36(@oclif/config@1.18.17(supports-color@10.2.2))(supports-color@10.2.2)
+      '@oclif/config': 1.18.17(supports-color@10.2.2)
       '@oclif/errors': 1.3.6
       '@types/semver': 7.7.1
-      cli-ux: 5.6.7(@oclif/config@1.18.17)
+      cli-ux: 5.6.7(@oclif/config@1.18.17(supports-color@10.2.2))
       cross-spawn: 7.0.6
-      debug: 4.4.3(supports-color@8.1.1)
+      debug: 4.4.3(supports-color@10.2.2)
       filesize: 6.4.0
       fs-extra: 9.1.0
-      http-call: 5.3.0
+      http-call: 5.3.0(supports-color@10.2.2)
       lodash: 4.18.1
       log-chopper: 1.0.2
       semver: 7.8.5
@@ -3843,15 +3802,15 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@oclif/plugin-warn-if-update-available@1.7.3':
+  '@oclif/plugin-warn-if-update-available@1.7.3(supports-color@10.2.2)':
     dependencies:
-      '@oclif/command': 1.8.36(@oclif/config@1.18.17)
-      '@oclif/config': 1.18.17
+      '@oclif/command': 1.8.36(@oclif/config@1.18.17(supports-color@10.2.2))(supports-color@10.2.2)
+      '@oclif/config': 1.18.17(supports-color@10.2.2)
       '@oclif/errors': 1.3.6
       chalk: 4.1.2
-      debug: 4.4.3(supports-color@8.1.1)
+      debug: 4.4.3(supports-color@10.2.2)
       fs-extra: 9.1.0
-      http-call: 5.3.0
+      http-call: 5.3.0(supports-color@10.2.2)
       lodash: 4.18.1
       semver: 7.8.5
     transitivePeerDependencies:
@@ -3864,9 +3823,9 @@ snapshots:
       esquery: 1.7.0
       typescript: 3.9.10
 
-  '@pnpm/tabtab@0.5.4':
+  '@pnpm/tabtab@0.5.4(supports-color@10.2.2)':
     dependencies:
-      debug: 4.4.3(supports-color@8.1.1)
+      debug: 4.4.3(supports-color@10.2.2)
       enquirer: 2.4.1
       minimist: 1.2.8
       untildify: 4.0.0
@@ -3917,14 +3876,14 @@ snapshots:
       '@sentry/types': 6.19.7
       tslib: 1.14.1
 
-  '@sentry/node@6.19.7':
+  '@sentry/node@6.19.7(supports-color@10.2.2)':
     dependencies:
       '@sentry/core': 6.19.7
       '@sentry/hub': 6.19.7
       '@sentry/types': 6.19.7
       '@sentry/utils': 6.19.7
       cookie: 0.4.2
-      https-proxy-agent: 5.0.1
+      https-proxy-agent: 5.0.1(supports-color@10.2.2)
       lru_map: 0.3.3
       tslib: 1.14.1
     transitivePeerDependencies:
@@ -3980,11 +3939,9 @@ snapshots:
 
   '@stablelib/base64@1.0.1': {}
 
-  '@strongdm/leash@1.1.7': {}
-
-  '@tokenizer/inflate@0.4.1':
+  '@tokenizer/inflate@0.4.1(supports-color@10.2.2)':
     dependencies:
-      debug: 4.4.3(supports-color@8.1.1)
+      debug: 4.4.3(supports-color@10.2.2)
       token-types: 6.1.2
     transitivePeerDependencies:
       - supports-color
@@ -4035,9 +3992,9 @@ snapshots:
 
   '@xmldom/xmldom@0.9.12': {}
 
-  agent-base@6.0.2:
+  agent-base@6.0.2(supports-color@10.2.2):
     dependencies:
-      debug: 4.4.3(supports-color@8.1.1)
+      debug: 4.4.3(supports-color@10.2.2)
     transitivePeerDependencies:
       - supports-color
 
@@ -4256,9 +4213,9 @@ snapshots:
     optionalDependencies:
       '@colors/colors': 1.5.0
 
-  cli-ux@5.6.7(@oclif/config@1.18.17):
+  cli-ux@5.6.7(@oclif/config@1.18.17(supports-color@10.2.2)):
     dependencies:
-      '@oclif/command': 1.8.36(@oclif/config@1.18.17)(supports-color@8.1.1)
+      '@oclif/command': 1.8.36(@oclif/config@1.18.17(supports-color@10.2.2))(supports-color@8.1.1)
       '@oclif/errors': 1.3.6
       '@oclif/linewrap': 1.0.0
       '@oclif/screen': 1.0.4
@@ -4361,6 +4318,12 @@ snapshots:
     dependencies:
       mimic-fn: 2.1.0
 
+  debug@4.4.3(supports-color@10.2.2):
+    dependencies:
+      ms: 2.1.3
+    optionalDependencies:
+      supports-color: 10.2.2
+
   debug@4.4.3(supports-color@8.1.1):
     dependencies:
       ms: 2.1.3
@@ -4385,8 +4348,6 @@ snapshots:
   define-lazy-prop@3.0.0: {}
 
   delayed-stream@1.0.0: {}
-
-  detect-libc@2.1.2: {}
 
   diff@8.0.4: {}
 
@@ -4515,9 +4476,9 @@ snapshots:
     dependencies:
       escape-string-regexp: 1.0.5
 
-  file-type@21.3.4:
+  file-type@21.3.4(supports-color@10.2.2):
     dependencies:
-      '@tokenizer/inflate': 0.4.1
+      '@tokenizer/inflate': 0.4.1(supports-color@10.2.2)
       strtok3: 10.5.0
       token-types: 6.1.2
       uint8array-extras: 1.6.0
@@ -4567,17 +4528,17 @@ snapshots:
 
   function-bind@1.1.2: {}
 
-  gaxios@7.3.1:
+  gaxios@7.3.1(supports-color@10.2.2):
     dependencies:
       extend: 3.0.2
-      https-proxy-agent: 7.0.6
+      https-proxy-agent: 7.0.6(supports-color@10.2.2)
       node-fetch: 3.3.2
     transitivePeerDependencies:
       - supports-color
 
-  gcp-metadata@8.1.2:
+  gcp-metadata@8.1.2(supports-color@10.2.2):
     dependencies:
-      gaxios: 7.3.1
+      gaxios: 7.3.1(supports-color@10.2.2)
       google-logging-utils: 1.1.3
       json-bigint: 1.0.0
     transitivePeerDependencies:
@@ -4654,12 +4615,12 @@ snapshots:
       merge2: 1.4.1
       slash: 3.0.0
 
-  google-auth-library@10.9.1:
+  google-auth-library@10.9.1(supports-color@10.2.2):
     dependencies:
       base64-js: 1.5.1
       ecdsa-sig-formatter: 1.0.11
-      gaxios: 7.3.1
-      gcp-metadata: 8.1.2
+      gaxios: 7.3.1(supports-color@10.2.2)
+      gcp-metadata: 8.1.2(supports-color@10.2.2)
       google-logging-utils: 1.1.3
       jws: 4.0.1
     transitivePeerDependencies:
@@ -4728,10 +4689,10 @@ snapshots:
 
   http-cache-semantics@4.3.0: {}
 
-  http-call@5.3.0:
+  http-call@5.3.0(supports-color@10.2.2):
     dependencies:
       content-type: 1.0.5
-      debug: 4.4.3(supports-color@8.1.1)
+      debug: 4.4.3(supports-color@10.2.2)
       is-retry-allowed: 1.2.0
       is-stream: 2.0.1
       parse-json: 4.0.0
@@ -4739,10 +4700,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  http-proxy-agent@9.1.0:
+  http-proxy-agent@9.1.0(supports-color@10.2.2):
     dependencies:
       agent-base: 9.0.0
-      debug: 4.4.3(supports-color@8.1.1)
+      debug: 4.4.3(supports-color@10.2.2)
       proxy-agent-negotiate: 1.1.0
     transitivePeerDependencies:
       - kerberos
@@ -4753,24 +4714,24 @@ snapshots:
       quick-lru: 5.1.1
       resolve-alpn: 1.2.1
 
-  https-proxy-agent@5.0.1:
+  https-proxy-agent@5.0.1(supports-color@10.2.2):
     dependencies:
-      agent-base: 6.0.2
-      debug: 4.4.3(supports-color@8.1.1)
+      agent-base: 6.0.2(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@10.2.2)
     transitivePeerDependencies:
       - supports-color
 
-  https-proxy-agent@7.0.6:
+  https-proxy-agent@7.0.6(supports-color@10.2.2):
     dependencies:
       agent-base: 7.1.4
-      debug: 4.4.3(supports-color@8.1.1)
+      debug: 4.4.3(supports-color@10.2.2)
     transitivePeerDependencies:
       - supports-color
 
-  https-proxy-agent@9.1.0:
+  https-proxy-agent@9.1.0(supports-color@10.2.2):
     dependencies:
       agent-base: 9.0.0
-      debug: 4.4.3(supports-color@8.1.1)
+      debug: 4.4.3(supports-color@10.2.2)
       proxy-agent-negotiate: 1.1.0
     transitivePeerDependencies:
       - kerberos
@@ -4893,33 +4854,33 @@ snapshots:
       app-path: 4.0.0
       plist: 3.1.1
 
-  jimp@1.6.1:
+  jimp@1.6.1(supports-color@10.2.2):
     dependencies:
-      '@jimp/core': 1.6.1
-      '@jimp/diff': 1.6.1
-      '@jimp/js-bmp': 1.6.1
-      '@jimp/js-gif': 1.6.1
-      '@jimp/js-jpeg': 1.6.1
-      '@jimp/js-png': 1.6.1
-      '@jimp/js-tiff': 1.6.1
+      '@jimp/core': 1.6.1(supports-color@10.2.2)
+      '@jimp/diff': 1.6.1(supports-color@10.2.2)
+      '@jimp/js-bmp': 1.6.1(supports-color@10.2.2)
+      '@jimp/js-gif': 1.6.1(supports-color@10.2.2)
+      '@jimp/js-jpeg': 1.6.1(supports-color@10.2.2)
+      '@jimp/js-png': 1.6.1(supports-color@10.2.2)
+      '@jimp/js-tiff': 1.6.1(supports-color@10.2.2)
       '@jimp/plugin-blit': 1.6.1
-      '@jimp/plugin-blur': 1.6.1
+      '@jimp/plugin-blur': 1.6.1(supports-color@10.2.2)
       '@jimp/plugin-circle': 1.6.1
-      '@jimp/plugin-color': 1.6.1
-      '@jimp/plugin-contain': 1.6.1
-      '@jimp/plugin-cover': 1.6.1
-      '@jimp/plugin-crop': 1.6.1
+      '@jimp/plugin-color': 1.6.1(supports-color@10.2.2)
+      '@jimp/plugin-contain': 1.6.1(supports-color@10.2.2)
+      '@jimp/plugin-cover': 1.6.1(supports-color@10.2.2)
+      '@jimp/plugin-crop': 1.6.1(supports-color@10.2.2)
       '@jimp/plugin-displace': 1.6.1
       '@jimp/plugin-dither': 1.6.1
       '@jimp/plugin-fisheye': 1.6.1
       '@jimp/plugin-flip': 1.6.1
-      '@jimp/plugin-hash': 1.6.1
+      '@jimp/plugin-hash': 1.6.1(supports-color@10.2.2)
       '@jimp/plugin-mask': 1.6.1
-      '@jimp/plugin-print': 1.6.1
+      '@jimp/plugin-print': 1.6.1(supports-color@10.2.2)
       '@jimp/plugin-quantize': 1.6.1
-      '@jimp/plugin-resize': 1.6.1
-      '@jimp/plugin-rotate': 1.6.1
-      '@jimp/plugin-threshold': 1.6.1
+      '@jimp/plugin-resize': 1.6.1(supports-color@10.2.2)
+      '@jimp/plugin-rotate': 1.6.1(supports-color@10.2.2)
+      '@jimp/plugin-threshold': 1.6.1(supports-color@10.2.2)
       '@jimp/types': 1.6.1
       '@jimp/utils': 1.6.1
     transitivePeerDependencies:
@@ -5027,7 +4988,7 @@ snapshots:
 
   make-error@1.3.6: {}
 
-  marked-terminal-renderer@2.2.0:
+  marked-terminal-renderer@2.2.0(supports-color@10.2.2):
     dependencies:
       ansi-regex: 6.4.0
       boxen: 8.0.1
@@ -5036,7 +4997,7 @@ snapshots:
       cli-table3: 0.6.5
       got: 14.6.6
       node-emoji: 2.2.0
-      terminal-image: 4.3.0
+      terminal-image: 4.3.0(supports-color@10.2.2)
       terminal-link: 5.0.0
     transitivePeerDependencies:
       - supports-color
@@ -5601,11 +5562,11 @@ snapshots:
       ansi-escapes: 7.3.0
       iterm2-version: 5.0.0
 
-  terminal-image@4.3.0:
+  terminal-image@4.3.0(supports-color@10.2.2):
     dependencies:
       chalk: 5.6.2
       image-dimensions: 2.6.0
-      jimp: 1.6.1
+      jimp: 1.6.1(supports-color@10.2.2)
       log-update: 8.0.0
       omggif: 1.0.10
       supports-terminal-graphics: 0.1.0

@@ -1,9 +1,6 @@
-ignoredBuiltDependencies:
-  - '@beads/bd'
-  - '@doist/todoist-cli'
-  - '@google/genai'
-  - protobufjs
-
-onlyBuiltDependencies:
-  - '@anthropic-ai/claude-code'
-  - opencode-ai
+allowBuilds:
+  '@anthropic-ai/claude-code': true
+  '@doist/todoist-cli': true
+  '@google/genai': false
+  opencode-ai: true
+  protobufjs: false
