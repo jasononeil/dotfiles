@@ -62,3 +62,6 @@ alias assume="source /Users/jason.oneil/.local/share/devbox/global/default/.devb
 
 # Desk-cli
 desk-cli shell-init fish | source
+
+# Go private modules
+export GOPRIVATE='github.com/cultureamp/*'
